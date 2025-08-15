@@ -1,11 +1,43 @@
-# Engineering, Business and Society (UGR)
+# Engineering, Business and Society – UGR
 
-This is a repository for the Engineering, Business and Society subject that I took in my first year of the Bachelor's Degree in Computer Engineering at University of Granada (UGR). Here you can find the notes that I did for this subject.
+This repository contains course materials for the **Engineering, Business and Society** course, part of the **Bachelor’s Degree in Computer Science** at the **University of Granada (UGR)**.
 
-## Contents
+---
 
-- Notes: This folder contains the notes that I took for the Engineering, Business and Society subject. The notes cover the basics of the fundamentals of engineering ethics, business management, communication skills, etc.
+##  Course Overview
+This course (6 ECTS, core/troncal) explores the relationship between engineering, business, and society. It provides essential insights into the organizational, institutional, and legal frameworks of enterprises, emphasizing the societal impact of technology.:contentReference[oaicite:9]{index=9}
 
-## Contact
+### Course Objectives
+- Understand the concept of business and institutional/legal frameworks.
+- Study organization and management principles.
+- Contextualize engineering practice within corporate and societal environments.:contentReference[oaicite:10]{index=10}
 
-If you have any questions or suggestions about my repository, you can contact me at joseapadialmolina@gmail.com. Thank you for visiting my GitHub profile. 😊
+---
+
+##  Repository Structure
+- `Teoria/` → Lecture notes and theory summaries  
+
+---
+
+##  Tools & Formats
+- **PDF / Markdown** → Documentation and notes  
+- **Slides (PDF/PowerPoint)** → For theory presentation  
+- **Diagrams / Charts** → Visual explanation of business or societal concepts
+
+---
+
+##  Academic Context
+- **Degree:** Bachelor’s in Computer Science (UGR)  
+- **Semester:** 2  
+- **Type:** Core (Troncal) course  
+- **ETCS:** 6 credits  
+
+---
+
+[![Back to Index](https://img.shields.io/badge/←%20Back_to_Index-2ea44f?style=for-the-badge)](https://github.com/josepadial-edu/bachelor-computer-science-index)
+
+---
+
+## 📬 Contact
+For questions or suggestions about these repositories:  
+🔗 [GitHub Profile – josepadial](https://github.com/josepadial)
